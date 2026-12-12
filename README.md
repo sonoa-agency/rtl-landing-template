@@ -1,13 +1,13 @@
 # قالب صفحة هبوط عربية (RTL)
 
-قالب صفحة هبوط عربية كاملة، مبني بـ **HTML وCSS وJavaScript بس** — بدون أي مكتبات ولا أدوات بناء. القالب من تطوير [وكالة صُنع](https://sonoa.online) وبيتستخدم كنقطة بداية لأي لاندنج بيدج عربي: **قالب وديمو من شغلنا الداخلي، مش مشروع عميل**.
+قالب صفحة هبوط عربية كاملة، مبني بـ **HTML وCSS وJavaScript بس**، بدون أي مكتبات ولا أدوات بناء. القالب من تطوير [وكالة صُنع](https://sonoa.online) وبيتستخدم كنقطة بداية لأي لاندنج بيدج عربي: **قالب وديمو من شغلنا الداخلي، مش مشروع عميل**.
 
 ![معاينة القالب](assets/screenshot.png)
 
 ## إيه اللي بيوضحه؟
 
 - **عربي أولاً**: اتجاه RTL كامل، خط Tajawal، وتعليقات الكود بالعربي.
-- **خفيف وسريع**: صفر اعتماديات — الصفحة تفتح في أقل من ثانية.
+- **خفيف وسريع**: صفر اعتماديات، الصفحة تفتح في أقل من ثانية.
 - **موبايل أولاً**: يتجاوب مع كل المقاسات.
 - **هوية بمتغيرات CSS**: غيّر الألوان والخط والمسافات من `:root` في أول `css/style.css`.
 - **تفاعلات جاهزة**: قائمة موبايل، عدّادات متحركة، ظهور عند التمرير، وتحقق من النموذج برسائل عربية.
@@ -19,7 +19,7 @@ HTML5 + CSS3 (متغيرات CSS، Grid، Flexbox) + JavaScript عادي (DOM AP
 
 ## التشغيل
 
-لا يحتاج أي تثبيت — افتح `index.html` في المتصفح مباشرة، أو شغّل خادماً محلياً:
+لا يحتاج أي تثبيت، افتح `index.html` في المتصفح مباشرة، أو شغّل خادماً محلياً:
 
 ```bash
 # أي من الأمرين
@@ -46,17 +46,17 @@ python3 -m http.server 8000
 
 ## الرخصة
 
-MIT — استخدمه بحرية في مشاريعك التجارية والشخصية.
+MIT: استخدمه بحرية في مشاريعك التجارية والشخصية.
 
 ## عن صُنع
 
-صُنع وكالة تسويق إلكتروني وبرمجة، بتشتغل مع شركات صغيرة ومتوسطة في مصر وخارجها. بنبني مواقع ومتاجر وأنظمة، وبنعمل التسويق اللي بيحرّكها. الكود هنا جزء من شغلنا الداخلي اللي بنشاركه — تقدر تشوف باقي شغلنا على [sonoa.online](https://sonoa.online).
+صُنع وكالة تسويق إلكتروني وبرمجة، بتشتغل مع شركات صغيرة ومتوسطة في مصر وخارجها. بنبني مواقع ومتاجر وأنظمة، وبنعمل التسويق اللي بيحرّكها. الكود هنا جزء من شغلنا الداخلي اللي بنشاركه، وتقدر تشوف باقي شغلنا على [sonoa.online](https://sonoa.online).
 
 ---
 
 # Arabic RTL Landing Template
 
-A complete Arabic landing page built with **plain HTML, CSS and JavaScript** — zero libraries, zero build step. Built by [Sonoa Agency](https://sonoa.online) as a starting point for Arabic landing pages. This is an **in-house template and demo, not client work**.
+A complete Arabic landing page built with **plain HTML, CSS and JavaScript**, zero libraries, zero build step. Built by [Sonoa Agency](https://sonoa.online) as a starting point for Arabic landing pages. This is an **in-house template and demo, not client work**.
 
 ![Template preview](assets/screenshot.png)
 
@@ -75,7 +75,7 @@ HTML5 + CSS3 (custom properties, Grid, Flexbox) + plain JavaScript (DOM API). No
 
 ## Running it
 
-Nothing to install — open `index.html` in a browser, or serve the folder locally:
+Nothing to install: open `index.html` in a browser, or serve the folder locally:
 
 ```bash
 # either one
@@ -102,8 +102,8 @@ python3 -m http.server 8000
 
 ## License
 
-MIT — use it freely in commercial and personal projects.
+MIT licence: use it freely in commercial and personal projects.
 
 ## About Sonoa
 
-Sonoa is a digital marketing and software agency working with small and medium businesses in Egypt and abroad. We build websites, stores and systems, and we run the marketing that moves them. The code here is part of our in-house work that we share openly — see the rest at [sonoa.online](https://sonoa.online).
+Sonoa is a digital marketing and software agency working with small and medium businesses in Egypt and abroad. We build websites, stores and systems, and we run the marketing that moves them. The code here is part of our in-house work that we share openly, see the rest at [sonoa.online](https://sonoa.online).
