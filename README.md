@@ -4,6 +4,8 @@
 
 ![معاينة القالب](assets/screenshot.png)
 
+**معاينة مباشرة:** https://sonoa-agency.github.io/rtl-landing-template/
+
 ## إيه اللي بيوضحه؟
 
 - **عربي أولاً**: اتجاه RTL كامل، خط Tajawal، وتعليقات الكود بالعربي.
